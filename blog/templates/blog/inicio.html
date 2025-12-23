@@ -1,0 +1,32 @@
+{% extends "blog/base.html" %}
+
+{% block extra_header %}
+<div class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-0">Bienvenido al Blog</h1>
+    </div>
+</div>
+{% endblock %}
+
+{% block contenido %}
+<div class="row g-4 text-center">
+    <div class="col-md-4">
+        <i class="fas fa-user-edit fa-3x text-primary mb-3"></i>
+        <h4>Autores</h4>
+        <p class="text-muted">Registra nuevos redactores.</p>
+        <a href="{% url 'form_autor' %}" class="btn btn-outline-primary btn-sm">Ir a Autores</a>
+    </div>
+    <div class="col-md-4 border-start border-end">
+        <i class="fas fa-newspaper fa-3x text-success mb-3"></i>
+        <h4>Publicaciones</h4>
+        <p class="text-muted">Carga artículos nuevos.</p>
+        <a href="{% url 'form_post' %}" class="btn btn-outline-success btn-sm">Crear Post</a>
+    </div>
+    <div class="col-md-4">
+        <i class="fas fa-search-plus fa-3x text-info mb-3"></i>
+        <h4>Buscador</h4>
+        <p class="text-muted">Encuentra publicaciones.</p>
+        <a href="{% url 'buscar_post' %}" class="btn btn-outline-info btn-sm">Probar Buscador</a>
+    </div>
+</div>
+{% endblock %}
